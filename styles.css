@@ -1,0 +1,72 @@
+/* Clara phone app download */
+:root {
+  --canvas: #f4f1ea;
+  --surface: #fffdf8;
+  --ink: #1c1915;
+  --muted: #3f3a33;
+  --steel: #1e4d38;
+  --focus: #0b3d2a;
+  --paper: #ffffff;
+}
+*, *::before, *::after { box-sizing: border-box; }
+html { font-size: 125%; }
+body {
+  margin: 0;
+  background: var(--canvas);
+  color: var(--ink);
+  font-family: ui-sans-serif, system-ui, "Segoe UI", Helvetica, Arial, sans-serif;
+  line-height: 1.6;
+}
+main {
+  width: min(42rem, calc(100% - 2rem));
+  margin: 0 auto;
+  padding: 2rem 0 3rem;
+}
+.kicker {
+  margin: 0 0 0.5rem;
+  font-size: 0.9rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--steel);
+}
+h1, h2 {
+  font-family: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif;
+  line-height: 1.15;
+  letter-spacing: -0.02em;
+}
+h1 { margin: 0 0 1rem; font-size: clamp(2.1rem, 7vw, 3.2rem); }
+h2 { margin: 2rem 0 0.75rem; font-size: 1.5rem; }
+p { margin: 0 0 1rem; }
+a { color: var(--steel); }
+a:focus-visible, .btn:focus-visible {
+  outline: 3px solid var(--steel);
+  outline-offset: 3px;
+}
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 3.2rem;
+  padding: 0.7rem 1.2rem;
+  border: 3px solid var(--steel);
+  border-radius: 2px;
+  background: var(--steel);
+  color: var(--paper);
+  font-weight: 700;
+  font-size: 1.05rem;
+  text-decoration: none;
+}
+.btn:hover { background: var(--focus); border-color: var(--focus); color: var(--paper); }
+ol { margin: 0 0 1rem; padding-left: 1.4rem; }
+ol li { margin: 0.65rem 0; }
+.hash {
+  font-family: ui-monospace, "Cascadia Mono", "Segoe UI Mono", Menlo, Consolas, monospace;
+  font-size: 0.9rem;
+  line-height: 1.45;
+  word-break: break-all;
+  background: var(--surface);
+  border: 2px solid var(--ink);
+  padding: 0.85rem 1rem;
+}
+.note { color: var(--muted); }
